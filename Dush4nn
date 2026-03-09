@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Duhs4nn</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+margin:0;
+}
+
+header{
+padding:50px;
+background:white;
+}
+
+h1{
+font-size:48px;
+letter-spacing:4px;
+}
+
+.subtitle{
+color:gray;
+font-size:20px;
+margin-bottom:10px;
+}
+
+.measurements{
+margin-top:10px;
+font-size:16px;
+}
+
+.hero{
+margin-top:50px;
+}
+
+.hero img{
+width:350px;
+border-radius:10px;
+}
+
+.section{
+margin-top:80px;
+}
+
+.portfolio{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:40px;
+}
+
+.portfolio img{
+width:250px;
+border-radius:10px;
+}
+
+.about{
+max-width:600px;
+margin:auto;
+font-size:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>DUHS4NN</h1>
+
+<p class="subtitle">Fashion Model</p>
+
+<p class="measurements">
+Height: 1.85 m | Chest: 91 cm | Waist: 74 cm | Hips: 95 cm
+</p>
+
+</header>
+
+<div class="hero">
+<img src="foto1.jpg">
+</div>
+
+<div class="section">
+
+<h2>Portfolio</h2>
+
+<div class="portfolio">
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+</div>
+
+</div>
+
+<div class="section about">
+
+<h2>About Me</h2>
+
+<p>
+Hi, I'm Duhs4nn. I'm a fashion model focused on modern fashion,
+streetwear and creative visual projects. Welcome to my portfolio.
+</p>
+
+</div>
+
+</body>
+</html>
